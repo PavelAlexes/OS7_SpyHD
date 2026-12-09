@@ -52,7 +52,7 @@ public class MyServerSocket {
                     String onlyMessage = getMessage.getMessage(message);
                     String onlyAgent = getMessage.getAgent(message);
 
-                    if (onlyMessage.equals("HD_SHUTDOWN")){
+                    if (onlyMessage.equals("HD_SHUTDOWN") && onlyAgent.equals("007")){
                         System.out.println("[ШТАБ] Сервер остановлен по команде.");
                         flag = true;
                         continue;
